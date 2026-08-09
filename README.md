@@ -77,3 +77,4 @@ The application is deployed publicly and accessible globally at: 🔗 https://ga
 
 📜 License
 Distributed under the MIT License. See LICENSE for more information.
+https://aistudio.google.com/apps/c32b2854-073f-4b4f-bb39-3c0a89c766a3?showAssistant=true&showPreview=true&project=gen-lang-client-0523456674&fullscreenApplet=true
